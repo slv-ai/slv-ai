@@ -26,7 +26,7 @@ I build end-to-end applications, from backend APIs and databases to interactive 
 
 ### 🤖 [YumQuest](https://github.com/slv-ai/YumQuest)
 
-**AI | RAG | PostgreSQL | pgvector | OpenAI | Amazon Bedrock**
+**AI | RAG | PostgreSQL | pgvector | OpenAI | Amazon Bedrock | React**
 
 An AI-powered recipe question-answering assistant that uses Retrieval-Augmented Generation (RAG) to deliver context-grounded cooking answers.
 
