@@ -49,7 +49,7 @@ A Flask REST API for managing tasks and goals, with Slack notifications to keep 
 
 A React application for tracking shared expenses and splitting bills between friends.
 
-### 🌦️ [MLOps Fraud Detection](https://github.com/slv-ai/MLOps-Fraud-Detection)
+### 🕵️‍♂️ [MLOps Fraud Detection](https://github.com/slv-ai/MLOps-Fraud-Detection)
 
 **Python |  FastAPI | MLFlow | AWS-Lambda | AWS-Kinesis | Terraform | AWS ECR | MLOps**
 
