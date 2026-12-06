@@ -6,19 +6,21 @@ I build end-to-end applications, from backend APIs and databases to interactive 
 
 ### Languages and Tools
 
-<img alt="Python" title="Python" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-<img alt="JavaScript" title="JavaScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-<img alt="React" title="React" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img alt="HTML5" title="HTML5" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-<img alt="CSS3" title="CSS3" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-<img alt="Flask" title="Flask" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" />
-<img alt="FastAPI" title="FastAPI" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
-<img alt="PostgreSQL" title="PostgreSQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-<img alt="OpenAI" title="OpenAI" height="28" src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" />
-<img alt="Amazon Bedrock" title="Amazon Bedrock" height="28" src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?logo=amazonaws&logoColor=white" />
-<img alt="Git" title="Git" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img alt="GitHub" title="GitHub" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img alt="VS Code" title="VS Code" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
+<p align="center">
+  <img alt="Python" title="Python" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" /> &nbsp;
+  <img alt="JavaScript" title="JavaScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" /> &nbsp;
+  <img alt="React" title="React" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" /> &nbsp;
+  <img alt="HTML5" title="HTML5" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" /> &nbsp;
+  <img alt="CSS3" title="CSS3" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" /> &nbsp;
+  <img alt="Flask" title="Flask" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" /> &nbsp;
+  <img alt="FastAPI" title="FastAPI" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" /> &nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /> &nbsp;
+  <img alt="OpenAI" title="OpenAI" height="28" src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" /> &nbsp;
+  <img alt="Amazon Bedrock" title="Amazon Bedrock" height="28" src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?logo=amazonaws&logoColor=white" /> &nbsp;
+  <img alt="Git" title="Git" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /> &nbsp;
+  <img alt="GitHub" title="GitHub" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" /> &nbsp;
+  <img alt="VS Code" title="VS Code" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
+</p>
 
 ## Featured Projects
 
