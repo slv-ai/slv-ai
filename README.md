@@ -1,93 +1,91 @@
-# Porselvi
+# Hi, I'm Porselvi 👋
 
-Hi, I'm Porselvi! 👋
-Aspiring Full Stack Engineer | Backend Developer | AI Developer
+**Aspiring Full-Stack Engineer |  AI Engineer**
 
-I build end-to-end applications, from designing backend APIs and managing databases to creating interactive frontend experiences. I'm passionate about backend engineering, full-stack development, and building AI-powered applications using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
+I build end-to-end applications, from backend APIs and databases to interactive frontend experiences. I'm especially interested in full-stack development and AI-powered applications using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
 
-🛠️ Languages and Technologies
+## 🛠️ Technologies
 
-💻 Programming Languages
+### Languages
 
-<p> <img alt="Python" title="Python" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" /> &nbsp; <img alt="JavaScript" title="JavaScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" /> </p>
+<img alt="Python" title="Python" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+<img alt="JavaScript" title="JavaScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
 
-🎨 Frontend Development
+### Frontend
 
-<p> <img alt="React" title="React" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" /> &nbsp; <img alt="HTML5" title="HTML5" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" /> &nbsp; <img alt="CSS3" title="CSS3" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" /> </p>
+<img alt="React" title="React" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+<img alt="HTML5" title="HTML5" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+<img alt="CSS3" title="CSS3" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
 
-⚙️ Backend Development
+### Backend and Databases
 
-<p> <img alt="Flask" title="Flask" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" /> &nbsp; <img alt="FastAPI" title="FastAPI" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" /> </p>
+<img alt="Flask" title="Flask" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" />
+<img alt="FastAPI" title="FastAPI" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
+<img alt="PostgreSQL" title="PostgreSQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
 
-🗄️ Databases
+### AI and Tools
 
-<p> <img alt="PostgreSQL" title="PostgreSQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /> </p>
+<img alt="OpenAI" title="OpenAI" height="28" src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" />
+<img alt="Amazon Bedrock" title="Amazon Bedrock" height="28" src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?logo=amazonaws&logoColor=white" />
+<img alt="Git" title="Git" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+<img alt="GitHub" title="GitHub" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+<img alt="VS Code" title="VS Code" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
 
-🤖 AI & LLM Technologies
+## Featured Projects
 
-<p> <img alt="OpenAI" title="OpenAI" height="35" src="https://cdn.simpleicons.org/openai" /> &nbsp; <img alt="Amazon Bedrock" title="Amazon Bedrock" height="35" src="https://cdn.simpleicons.org/amazonbedrock" /> </p>
+### 🤖 [YumQuest](https://github.com/slv-ai/YumQuest)
 
-🔧 Development Tools
+**AI | RAG | PostgreSQL | pgvector | OpenAI | Amazon Bedrock**
 
-<p> <img alt="Git" title="Git" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /> &nbsp; <img alt="GitHub" title="GitHub" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" /> &nbsp; <img alt="VS Code" title="VS Code" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" /> </p>
+An AI-powered recipe question-answering assistant that uses Retrieval-Augmented Generation (RAG) to deliver context-grounded cooking answers.
 
-### ✨ Featured Projects
+- Retrieves relevant recipes using PostgreSQL and pgvector.
+- Generates answers grounded in retrieved recipe content.
+- Supports OpenAI and Amazon Bedrock through configurable providers.
+- Compares model cost, response speed, and answer quality.
 
-🤖 [YumQuest](https://github.com/slv-ai/YumQuest)
+## My Projects
 
-AI | RAG | PostgreSQL | pgvector | OpenAI | Amazon Bedrock
+### 📋 [Task List API](https://github.com/slv-ai/task-list-api)
 
-An AI-powered recipe question-answering assistant that uses Retrieval-Augmented Generation (RAG) to provide context-grounded cooking answers.
+**Python | Flask | REST API | Slack**
 
-Retrieves relevant recipes using PostgreSQL and pgvector.
-Generates answers grounded in retrieved recipe content.
-Supports OpenAI and Amazon Bedrock through configurable providers.
-Enables comparison of model cost, response speed, and answer quality.
+A Flask REST API for managing tasks and goals, with Slack notifications to keep users updated.
 
-### ✨ My Projects
+### 💸 [Eat-N-Split](https://github.com/slv-ai/Eat-N-Split)
 
-📋 [Task List API](https://github.com/slv-ai/task-list-api)
-
-Python | Flask | REST API | Slack
-
-A Flask-based REST API for managing tasks and goals.
-
-Provides endpoints for task and goal management.
-Integrates Slack notifications to keep users updated.
-💸 [Eat - N- Split](https://github.com/slv-ai/Eat-N-Split)
-
-React | JavaScript
+**React | JavaScript**
 
 A React application for tracking shared expenses and splitting bills between friends.
 
-Tracks expenses between friends.
-Calculates individual balances and amounts owed.
-Provides an interactive user interface.
-🌦️ [Weather Report](https://github.com/slv-ai/weather-report)
+### 🌦️ [Weather Report](https://github.com/slv-ai/weather-report)
 
-JavaScript | OpenWeatherMap API | HTML | CSS
+**JavaScript | OpenWeatherMap API | HTML | CSS**
 
-A weather application that fetches and displays weather information using the OpenWeatherMap API.
+A weather application that fetches and displays current weather information through the OpenWeatherMap API.
 
-Fetches weather data through API integration.
-Displays weather information in a user-friendly interface.
+## 🏆 Certification
 
-🏆 Certifications
+- AWS Certified Machine Learning - Specialty
 
-☁️ AWS Certified Machine Learning – Specialty
-📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=slv-ai&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=slv-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /> </p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slv-ai&theme=tokyonight" alt="Porselvi's GitHub profile summary" />
+</p>
 
-<p align="center"> <img src="https://streak-stats.demolab.com?user=slv-ai&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" /> </p>
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slv-ai&theme=tokyonight" alt="Porselvi's GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=slv-ai&theme=tokyonight" alt="Top languages used by Porselvi" />
+</p>
 
-📈 Profile Visitors
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=slv-ai&theme=tokyonight&hide_border=true" alt="Porselvi's GitHub contribution streak" />
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=slv-ai&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" /> </p>
+## 📫 Let's Connect
 
-📫 Let's Connect!
+[![GitHub](https://img.shields.io/badge/GitHub-%40slv--ai-181717?style=flat&logo=github)](https://github.com/slv-ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/porselvi-lakshminarayanan-8aa96b28b)
 
-💻 GitHub: @slv-ai
 I'm always interested in building meaningful projects, exploring new technologies, and learning through hands-on development.
-
-<p align="center"> ⭐️ From <a href="https://github.com/slv-ai">Porselvi</a> </p>
