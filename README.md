@@ -4,27 +4,16 @@
 
 I build end-to-end applications, from backend APIs and databases to interactive frontend experiences. I'm especially interested in full-stack development and AI-powered applications using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
 
-## 🛠️ Technologies
-
-### Languages
+### Languages and Tools
 
 <img alt="Python" title="Python" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
 <img alt="JavaScript" title="JavaScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-
-### Frontend
-
 <img alt="React" title="React" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
 <img alt="HTML5" title="HTML5" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
 <img alt="CSS3" title="CSS3" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-
-### Backend and Databases
-
 <img alt="Flask" title="Flask" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" />
 <img alt="FastAPI" title="FastAPI" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
 <img alt="PostgreSQL" title="PostgreSQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-
-### AI and Tools
-
 <img alt="OpenAI" title="OpenAI" height="28" src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" />
 <img alt="Amazon Bedrock" title="Amazon Bedrock" height="28" src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?logo=amazonaws&logoColor=white" />
 <img alt="Git" title="Git" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
