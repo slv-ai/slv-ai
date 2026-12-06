@@ -1,10 +1,10 @@
 # Hi, I'm Porselvi 👋
 
-**Aspiring Full-Stack Engineer |  AI Engineer**
+**👩🏻‍💻 Aspiring Full-Stack Engineer |  AI Engineer** 
 
 I build end-to-end applications, from backend APIs and databases to interactive frontend experiences. I'm especially interested in full-stack development and AI-powered applications using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
 
-### Languages and Tools
+### 🛠️ Languages and Tools
 
 <p align="center">
   <img alt="Python" title="Python" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" /> &nbsp;
@@ -22,7 +22,7 @@ I build end-to-end applications, from backend APIs and databases to interactive 
   <img alt="VS Code" title="VS Code" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
 </p>
 
-## Featured Projects
+## 🌟 Featured Projects
 
 ### 🤖 [YumQuest](https://github.com/slv-ai/YumQuest)
 
@@ -35,7 +35,7 @@ An AI-powered recipe question-answering assistant that uses Retrieval-Augmented 
 - Supports OpenAI and Amazon Bedrock through configurable providers.
 - Compares model cost, response speed, and answer quality.
 
-## My Projects
+## ✨ My Projects
 
 ### 📋 [Task List API](https://github.com/slv-ai/task-list-api)
 
