@@ -45,15 +45,15 @@ A Flask REST API for managing tasks and goals, with Slack notifications to keep 
 
 ### 💸 [Eat-N-Split](https://github.com/slv-ai/Eat-N-Split)
 
-**React | JavaScript**
+**React | JavaScript |HTML | CSS**
 
 A React application for tracking shared expenses and splitting bills between friends.
 
-### 🌦️ [Weather Report](https://github.com/slv-ai/weather-report)
+### 🌦️ [MLOps Fraud Detection](https://github.com/slv-ai/MLOps-Fraud-Detection)
 
-**JavaScript | OpenWeatherMap API | HTML | CSS**
+**Python |  FastAPI | MLFlow | AWS-Lambda | AWS-Kinesis | Terraform | AWS ECR | MLOps**
 
-A weather application that fetches and displays current weather information through the OpenWeatherMap API.
+An end-to-end fraud-detection project covering exploratory analysis, model training and tracking, and a real-time AWS inference pipeline. 
 
 ## 🏆 Certification
 
